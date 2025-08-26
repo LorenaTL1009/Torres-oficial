@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fresas con Chocolate</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: linear-gradient(to bottom right, #ffafbd, #ffc3a0);
+      color: #fff;
+    }
+
+    header {
+      background-color: #8b0000;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+    }
+
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1587314168485-3236e0b0f3f1');
+      background-size: cover;
+      background-position: center;
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    .hero h2 {
+      background-color: rgba(0, 0, 0, 0.5);
+      display: inline-block;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .productos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 50px 20px;
+    }
+
+    .producto {
+      background-color: #fff0f5;
+      border: 3px solid #d2691e;
+      border-radius: 15px;
+      padding: 20px;
+      width: 250px;
+      text-align: center;
+      color: #000;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+
+    .producto:hover {
+      transform: scale(1.05);
+    }
+
+    .producto img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .boton-comprar {
+      background-color: #d2691e;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      margin-top: 10px;
+      font-size: 1em;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .boton-comprar:hover {
+      background-color: #a0522d;
+    }
+
+    footer {
+      background-color: #8b0000;
+      padding: 20px;
+      text-align: center;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🍓 Fresas con Chocolate 🍫</h1>
+  </header>
+
+  <section class="hero">
+    <h2>¡Deliciosas, frescas y listas para disfrutar!</h2>
+  </section>
+
+  <section class="productos">
+    <div class="producto">
+      <img src="https://media.istockphoto.com/id/538687337/es/foto/caseras-frutillas-ba%C3%B1adas-en-chocolate.jpg?s=612x612&w=0&k=20&c=tnQKUv1aFPraiGE7l54c7huDgHKtHcipG-bwH6HCer0=" alt="Fresas Clásicas">
+      <h3>Fresas Clásicas</h3>
+      <p>6 fresas cubiertas de chocolate semiamargo</p>
+      <p><strong>$5.00</strong></p>
+      <button class="boton-comprar">Comprar</button>
+    </div>
+
+    <div class="producto">
+      <img src="https://media.istockphoto.com/id/470011962/es/foto/fresas-con-leche-splash.jpg?s=612x612&w=0&k=20&c=pKmOTO92Z8wuMQR45kkgM7qjlTfHPAh2wIdMQPehUb4= ">
+      <h3>Fresas con Leche</h3>
+      <p>6 fresas bañadas en chocolate con leche</p>
+      <p><strong>$5.50</strong></p>
+      <button class="boton-comprar">Comprar</button>
+    </div>
+
+    <div class="producto">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyohnsZjFL-z1OQILq8fHWI_-toTJC49V7BQ&s">
+      <h3>Fresas Deluxe</h3>
+      <p>Fresas gourmet con toppings variados</p>
+      <p><strong>$7.00</strong></p>
+      <button class="boton-comprar">Comprar</button>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Fresas con Chocolate. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
